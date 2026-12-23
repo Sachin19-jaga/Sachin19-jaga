@@ -14,6 +14,7 @@ I build **local LLM applications** (RAG, hybrid retrieval, GraphRAG), **multi-ag
 | Project | What it does | Stack |
 |---|---|---|
 | **[KisanSaathi](https://github.com/Sachin19-jaga/KisanSaathi)** | Fully local Tamil–English RAG assistant for government agriculture schemes, with page-level citations. Tamil OCR error 0.42 → 0.02; GraphRAG Hit@5 1.00, MRR 0.89 on a 30-question bilingual set. | Python, FastAPI, React, BGE-M3, ChromaDB, Neo4j, Ollama, Docker |
+| **[ScamShield](https://github.com/Sachin19-jaga/scamshield)** | Offline Android app that warns about scam messages in Tamil, English and Tanglish: checks WhatsApp/SMS alerts, links, UPI QR codes, screenshots and calls on the phone. On 135 held-out real messages it flagged 29/31 scams with 1 false alarm in 104 safe messages. | Flutter, Kotlin, Python, scikit-learn, Tesseract, ML Kit |
 | **[AutoTestAI](https://github.com/Sachin19-jaga/AutoTestAI)** | Multi-agent platform that reads an OpenAPI spec, generates and runs tests, and writes root-cause bug reports. Found 14/14 planted bugs (manual testing: 13/14). | Python, FastAPI, Ollama, NumPy, Playwright |
 | **[SignBridge](https://github.com/Sachin19-jaga/SignBridgeFlutter)** | Offline-first app for deaf and blind users: on-device sign detection, object recognition with speech, offline SOS. | Flutter, TensorFlow Lite, MediaPipe |
 | **[TrustMeter](https://github.com/Sachin19-jaga/TrustMeter)** | AI exam-proctoring app that turns on-device face detection into a live Integrity Score. | Flutter, Google ML Kit |
